@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src=".github/capybara.png" alt="Capybara" width="160">
-
-# Capybara for Wear OS
+# Capybara (Tamagotchi Paradise Emulator) for Wear OS (Android)
 
 **The Capybara emulator core on your wrist.**
 
